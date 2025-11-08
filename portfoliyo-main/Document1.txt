@@ -1,0 +1,4 @@
+Hey there! I’m a web developer in training who loves building interactive and visually appealing web applications.
+I’m focused on mastering the MERN stack (MongoDB, Express, React, Node.js) and improving my design sense with Tailwind CSS and Figma.
+
+I’m passionate about solving problems, learning new technologies, and contributing to open-source projects.
